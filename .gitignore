@@ -1,0 +1,34 @@
+# Environment and secrets
+.env
+*.session
+*.session-journal
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+.venv/
+venv/
+
+# Downloads
+downloads/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and cache
+logs/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db

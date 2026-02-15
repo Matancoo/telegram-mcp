@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "telegram-mcp"
+version = "0.1.0"
+description = "Telegram MCP server for Claude Code - personal data extraction via Telethon MTProto client"
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp>=2.0.0",
+    "telethon>=1.37",
+    "pydantic>=2.0.0",
+    "python-dotenv>=1.0.0",
+    "aiofiles>=23.0.0",
+    "cryptg>=0.4",
+]
+
+[project.scripts]
+telegram-mcp = "telegram_mcp.server:main"
